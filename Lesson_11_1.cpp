@@ -14,15 +14,15 @@ int main(){
 	string hello = "Здравствуйте";
 	char symbol = '!';
 	char space = ' ';
-	char comma = ',';
-
+	char coma = ',';
 	
 	cout<<"Введите имя: ";
 	cin>>name;
-	cout<<"Введите имя: ";
+	cout<<"Введите фамилию: ";
 	cin>>surname;
 	
-	cout<<hello<<comma<<space<<name<<space<<surname<<symbol;
+	string result = hello + coma + space + name + space + surname + symbol;
+	
+	cout<<result<<std::endl;
 	return 0;	
 }
-
